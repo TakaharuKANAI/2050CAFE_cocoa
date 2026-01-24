@@ -649,10 +649,10 @@
     function answerQ3(answer) {
       // Q3: 朝、目が覚めて最初にすることは？
       const q3Scores = {
-        'A': { caramel: 2, adult: 1 },         // カーテンを開ける
-        'B': { orange: 2, chocoa: 1 },         // スマホを見る
+        'A': { caramel: 2, oldfashion: 1 },    // カーテンを開ける
+        'B': { chocoa: 2, orange: 1 },         // スマホを見る
         'C': { sesame: 2, marshmallow: 1 },    // 布団
-        'D': { ginger: 2, oldfashion: 1 }      // 水を飲む
+        'D': { ginger: 2, adult: 1 }           // 水を飲む
       };
       
       Object.keys(q3Scores[answer]).forEach(cocoa => {
@@ -666,7 +666,7 @@
     function answerQ4(answer) {
       // Q4: 一人で過ごす休日
       const q4Scores = {
-        'A': { adult: 3, sesame: 1 },          // 静かに読書
+        'A': { adult: 3, oldfashion: 1 },      // 静かに読書
         'B': { ginger: 3, chocoa: 1 },         // 知らない街
         'C': { sesame: 3, caramel: 1 },        // 部屋を整理
         'D': { orange: 3, marshmallow: 1 }     // 友だちと
@@ -683,8 +683,8 @@
     function answerQ5(answer) {
       // Q5: 本を読むならどんな場所？
       const q5Scores = {
-        'A': { oldfashion: 3, ginger: 1 },     // 図書館の奥
-        'B': { chocoa: 3, adult: 1 },          // 知らない街のカフェ
+        'A': { oldfashion: 3, adult: 1 },      // 図書館の奥
+        'B': { chocoa: 3, ginger: 1 },         // 知らない街のカフェ
         'C': { marshmallow: 3, sesame: 1 },    // 自分の部屋
         'D': { caramel: 3, orange: 1 }         // 公園のベンチ
       };
@@ -698,12 +698,12 @@
     }
 
     function answerQ6(answer) {
-      // Q6: 静けさで思い浮かぶのは？（決定打）
+      // Q6: 静けさで思い浮かぶのは？（決定打 - 8種を2種ずつ均等に）
       const q6Scores = {
-        'A': { ginger: 4, oldfashion: 3 },     // 雪の深夜
-        'B': { adult: 4, chocoa: 3 },          // 美術館
-        'C': { sesame: 4, marshmallow: 3 },    // 呼吸だけの部屋
-        'D': { caramel: 4, orange: 3 }         // 夕日の海辺
+        'A': { oldfashion: 4, ginger: 4 },     // 雪の深夜
+        'B': { adult: 4, chocoa: 4 },          // 美術館
+        'C': { sesame: 4, marshmallow: 4 },    // 呼吸だけの部屋
+        'D': { caramel: 4, orange: 4 }         // 夕日の海辺
       };
       
       Object.keys(q6Scores[answer]).forEach(cocoa => {
@@ -717,10 +717,10 @@
     function answerQ7(answer) {
       // Q7: AIに関わらせたくないこと（最終調整）
       const q7Scores = {
-        'A': { chocoa: 4, ginger: 2 },         // 今夜何を食べるか
-        'B': { orange: 4, caramel: 2 },        // 誰に会いたいか
-        'C': { oldfashion: 4, adult: 2 },      // 自分が何者か
-        'D': { marshmallow: 4, sesame: 2 }     // 何を楽しいと感じるか
+        'A': { chocoa: 3, ginger: 1 },         // 今夜何を食べるか
+        'B': { orange: 3, caramel: 1 },        // 誰に会いたいか
+        'C': { oldfashion: 2, adult: 2 },      // 自分が何者か
+        'D': { marshmallow: 3, sesame: 1 }     // 何を楽しいと感じるか
       };
       
       Object.keys(q7Scores[answer]).forEach(cocoa => {
